@@ -1,0 +1,25 @@
+#  Virtual environment (ALL variations)
+venv/
+.venv/
+env/
+ENV/
+
+#  Windows venv internal folders
+Lib/
+Scripts/
+Include/
+pyvenv.cfg
+
+#  Python packages
+site-packages/
+
+#  IDE
+.vscode/
+.idea/
+
+#  Cache
+__pycache__/
+*.pyc
+
+#  Env files
+.env
